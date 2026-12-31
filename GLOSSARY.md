@@ -43,7 +43,7 @@ _Avoid_: remote support, remote access, remote maintenance
 ### Protection
 
 **Approval**:
-The admin's decision, made on the server, that an app may be present and startable on a device. Without approval the user can neither install nor start an app.
+The admin's decision, signed with the admin key and passed on by the server, that an app may be present and startable on a device. Without approval the user can neither install nor start an app.
 _German_: Freigabe
 _Avoid_: whitelist, permission, authorization
 
@@ -53,7 +53,7 @@ _German_: Admin-Schlüssel
 _Avoid_: master key, root key, signing key
 
 **Recovery key**:
-A key kept offline that can only put a new admin key in place when the old one is lost.
+A key kept offline that can only replace all admin keys with a new one, when an admin key is lost or stolen.
 _German_: Wiederherstellungsschlüssel
 _Avoid_: backup key, master key, emergency key
 
