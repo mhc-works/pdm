@@ -43,9 +43,19 @@ _Avoid_: remote support, remote access, remote maintenance
 ### Protection
 
 **Approval**:
-The admin's decision, made on the server, that an app may be present and startable on a device. Without approval the user can neither install nor start an app.
+The admin's decision, signed with the admin key and passed on by the server, that an app may be present and startable on a device. Without approval the user can neither install nor start an app.
 _German_: Freigabe
 _Avoid_: whitelist, permission, authorization
+
+**Admin key**:
+The key with which the admin signs rules. A device applies a rule only with the signature of an admin key it trusts. It is not stored on the server.
+_German_: Admin-Schlüssel
+_Avoid_: master key, root key, signing key
+
+**Recovery key**:
+A key kept offline that can only replace all admin keys with a new one, when an admin key is lost or stolen.
+_German_: Wiederherstellungsschlüssel
+_Avoid_: backup key, master key, emergency key
 
 **Way out**:
 A way to lift the lock of a device that still works when PDM, the server or remote help fails. Every locking feature needs one before it is built.
